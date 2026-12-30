@@ -10,6 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ramyaramya/)
 [![GitHub](https://img.shields.io/badge/GitHub-ramya31g-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ramya31g)
+[![Live Demo](https://img.shields.io/badge/Live%20Portfolio-Visit-2EA44F?style=flat-square&logo=github&logoColor=white)](https://ramya31g.github.io/ramya-portfolio/)
 
 </div>
 
@@ -55,6 +56,10 @@ I learn by building, iterating, and sharing projects. I’m continuing to grow m
 
 ## Featured Projects
 
+### [Personal Portfolio](https://github.com/ramya31g/ramya-portfolio)
+My responsive personal portfolio website.
+[Live demo](https://ramya31g.github.io/ramya-portfolio/)
+
 ### [BiteBliss](https://github.com/ramya31g/BiteBliss)
 A full-stack cake and dessert e-commerce application with customer and admin experiences, product browsing, cart and checkout flows, and order management.  
 [Live demo](https://bite-bliss-teal.vercel.app)
@@ -88,7 +93,7 @@ An AI-powered digital governance and public information platform.
 | [Full Stack Portfolio](https://github.com/ramya31g/ramya-fullstack-portfolio) | Responsive developer portfolio built with HTML, CSS, and JavaScript | HTML |
 | [Quizmaster Online Quiz](https://github.com/ramya31g/quizmaster-online-quiz) | Online quiz application with six categories and 120 questions | JavaScript |
 | [Raytan E-commerce Website](https://github.com/ramya31g/raytan-ecommerce-website) | Responsive e-commerce website with cart, wishlist, and checkout | JavaScript |
-| [Personal Portfolio](https://github.com/ramya31g/ramya-portfolio) | Personal portfolio website | HTML |
+| [Personal Portfolio](https://github.com/ramya31g/ramya-portfolio) | [Live demo](https://ramya31g.github.io/ramya-portfolio/) | HTML |
 | [Nova Studio](https://github.com/ramya31g/nova_studio) | Creative digital agency landing page | CSS |
 | [Contact Manager](https://github.com/ramya31g/contact-manager) | Contact manager website | HTML |
 | [GitHub Profile README](https://github.com/ramya31g/ramya31g) | This profile and project index | Markdown |
