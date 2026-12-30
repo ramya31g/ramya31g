@@ -57,20 +57,41 @@ I learn by building, iterating, and sharing projects. I’m continuing to grow m
 
 ### [BiteBliss](https://github.com/ramya31g/BiteBliss)
 A full-stack cake and dessert e-commerce application with customer and admin experiences, product browsing, cart and checkout flows, and order management.  
-**Built with:** React, Node.js, Express, SQLite  
 [Live demo](https://bite-bliss-teal.vercel.app)
 
 ### [HouseJoy Home Services](https://github.com/ramya31g/housejoy-home-services)
 A home-services marketplace for discovering services, booking appointments, and managing customer and provider workflows.  
-**Built with:** React, FastAPI, Python  
 [Live demo](https://housejoy-home-services.vercel.app)
 
 ### [AI Study Snap](https://github.com/ramya31g/ai-study-snap)
-A Python project exploring how uploaded images can be converted into AI-generated study notes.
+A Python project described as uploading images and converting them into AI notes.
 
 ### [Civic Pulse](https://github.com/ramya31g/civic-pulse)
 An AI-powered digital governance and public information platform.  
 [Live demo](https://civic-pulse-ramya-4041.vercel.app)
+
+## All 18 Repositories
+
+| Repository | Description | Primary language |
+| --- | --- | --- |
+| [BiteBliss](https://github.com/ramya31g/BiteBliss) | Full-stack cake and dessert e-commerce platform | JavaScript |
+| [HouseJoy Home Services](https://github.com/ramya31g/housejoy-home-services) | Home-services marketplace for discovery and bookings | JavaScript |
+| [AI Study Snap](https://github.com/ramya31g/ai-study-snap) | Upload images and convert them into AI notes | Python |
+| [Civic Pulse](https://github.com/ramya31g/civic-pulse) | AI-powered digital governance and public information platform | TypeScript |
+| [Skill Exchange Marketplace](https://github.com/ramya31g/Skill-Exchange-Market-place) | Description not provided | Not listed |
+| [Mini MacroSnap](https://github.com/ramya31g/mini-macrosnap) | Description not provided | Python |
+| [AnchoringAI](https://github.com/ramya31g/anchoringai) | Description not provided | TypeScript |
+| [Lost and Found Device](https://github.com/ramya31g/lostandfounddevice) | Description not provided | Not listed |
+| [Magic Bedtime AI](https://github.com/ramya31g/magic-bedtime-ai) | Description not provided | TypeScript |
+| [Interactive JavaScript Features](https://github.com/ramya31g/interactive-javascript-features) | Interactive task manager using HTML, CSS, and JavaScript | JavaScript |
+| [Responsive Business Landing Page](https://github.com/ramya31g/responsive-business-landing-page) | Responsive business landing page using HTML, CSS, and JavaScript | CSS |
+| [Full Stack Portfolio](https://github.com/ramya31g/ramya-fullstack-portfolio) | Responsive developer portfolio built with HTML, CSS, and JavaScript | HTML |
+| [Quizmaster Online Quiz](https://github.com/ramya31g/quizmaster-online-quiz) | Online quiz application with six categories and 120 questions | JavaScript |
+| [Raytan E-commerce Website](https://github.com/ramya31g/raytan-ecommerce-website) | Responsive e-commerce website with cart, wishlist, and checkout | JavaScript |
+| [Personal Portfolio](https://github.com/ramya31g/ramya-portfolio) | Personal portfolio website | HTML |
+| [Nova Studio](https://github.com/ramya31g/nova_studio) | Creative digital agency landing page | CSS |
+| [Contact Manager](https://github.com/ramya31g/contact-manager) | Contact manager website | HTML |
+| [GitHub Profile README](https://github.com/ramya31g/ramya31g) | This profile and project index | Markdown |
 
 ## Currently Exploring
 
